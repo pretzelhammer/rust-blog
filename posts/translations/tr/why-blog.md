@@ -6,7 +6,7 @@ Rust'ı öğrenme sürecinde kavramları anlamlandırmaya ve düzene sokmaya ça
 
 Ayrıca oldukça cesaretlendirici bu karikatürü gördüm:
 
-![holy shit two cakes](../assets/holy-shit-two-cakes.png)
+![holy shit two cakes](../../../assets/holy-shit-two-cakes.png)
 
 _Artist credit: [stuffman](https://stuffman.tumblr.com/)_
 
